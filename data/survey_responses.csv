@@ -1,0 +1,166 @@
+response_id,respondent_group,question,answer,satisfaction
+R001,Student,What is working well in our academic and campus environment?,Instructors break down difficult concepts with practical examples and encourage questions during lectures.,5
+R002,Student,What is the single biggest area where we need improvement?,Campus Wi-Fi disconnects frequently in the third-floor study rooms whenever multiple students join video calls.,2
+R003,Parent,How can communication and support services be improved?,Monthly progress summaries from class advisors would help parents stay informed before mid-term exams.,3
+R004,Staff,"Any additional feedback on facilities, schedule, or resources?",Projectors in Block B dim after twenty minutes and need bulb replacements before the next semester.,2
+R005,Student,What is working well in our academic and campus environment?,The peer tutoring center and academic advisors have been super approachable whenever I needed help planning courses.,5
+R006,Parent,What is the single biggest area where we need improvement?,Morning school buses on the east route often arrive fifteen minutes late without any SMS alert.,2
+R007,Staff,What is working well in our academic and campus environment?,Collaborative curriculum planning across departments has made project rubrics much clearer for students.,4
+R008,Student,"Any additional feedback on facilities, schedule, or resources?",Having three major assignment deadlines on the same Friday creates unnecessary stress during midterms.,2
+R009,Parent,What is working well in our academic and campus environment?,Faculty members respond thoughtfully during parent-teacher meetings and genuinely care about student growth.,5
+R010,Staff,How can communication and support services be improved?,Administrative circulars are sometimes sent late in the evening for next-morning events leaving little prep time.,2
+R011,Student,What is the single biggest area where we need improvement?,The cafeteria runs out of affordable vegetarian meals by 1:15 PM and seating gets very cramped.,2
+R012,Student,"Any additional feedback on facilities, schedule, or resources?",Good,4
+R013,Parent,"Any additional feedback on facilities, schedule, or resources?",Tuition payment receipts on the online portal take too long to update and customer desk lines stay busy.,2
+R014,Staff,What is the single biggest area where we need improvement?,Lab computers in Room 204 freeze while running data analysis software and urgently need RAM upgrades.,2
+R015,Student,How can communication and support services be improved?,"Career counseling workshops helped me polish my resume, though more alumni mock interviews would be great.",4
+R016,Parent,What is working well in our academic and campus environment?,The campus feels safe and well-monitored with courteous security staff at the main entrance gate.,4
+R017,Staff,"Any additional feedback on facilities, schedule, or resources?",Back-to-back afternoon lectures across opposite buildings leave instructors with barely five minutes to transition.,2
+R018,Student,What is the single biggest area where we need improvement?,Library silent zones lack proper air conditioning in the afternoon and seating fills up before 10 AM.,2
+R019,Student,What is working well in our academic and campus environment?,Hands-on coding labs and industry case studies make theoretical subjects much easier to apply.,5
+R020,Parent,How can communication and support services be improved?,"A single unified calendar for holidays, exams, and fee deadlines would eliminate confusion across WhatsApp groups.",3
+R021,Staff,What is working well in our academic and campus environment?,IT support tickets for smartboard calibration are resolved quickly on most mornings.,4
+R022,Student,"Any additional feedback on facilities, schedule, or resources?","Teachers are supportive and approachable, but the Wi-Fi drops constantly in the library and the bus schedule is unreliable.",3
+R023,Parent,What is the single biggest area where we need improvement?,Canteen hygiene around the drinking water stations needs stricter daily inspection and cleaner trays.,2
+R024,Staff,How can communication and support services be improved?,Faculty need clearer guidelines on handling student accommodation requests and counseling referrals.,3
+R025,Student,What is the single biggest area where we need improvement?,Exam schedules place two core quantitative papers on consecutive days with no study gap in between.,1
+R026,Student,What is working well in our academic and campus environment?,The updated digital library portal gives fast access to IEEE papers and previous year question banks.,4
+R027,Parent,"Any additional feedback on facilities, schedule, or resources?","My child enjoys the robotics club and supportive faculty, even though classroom fans are noisy.",4
+R028,Staff,What is the single biggest area where we need improvement?,Restrooms on the second floor of the science wing frequently lack soap and timely maintenance.,2
+R029,Student,How can communication and support services be improved?,Scholarship renewal notices should be emailed at least three weeks earlier with a simple checklist.,3
+R030,Parent,What is the single biggest area where we need improvement?,Overcrowded,2
+R031,Staff,What is working well in our academic and campus environment?,Mentorship circles give first-year students a safe space to discuss stress and time management.,5
+R032,Student,"Any additional feedback on facilities, schedule, or resources?","Evening shuttle buses stop running at 6:30 PM, which makes staying late for lab projects difficult.",2
+R033,Parent,How can communication and support services be improved?,Attendance alerts should reach parents the same day rather than in a weekly summary.,3
+R034,Staff,"Any additional feedback on facilities, schedule, or resources?",Grading turnaround expectations are unrealistic when class sizes exceed seventy students without teaching assistants.,2
+R035,Student,What is working well in our academic and campus environment?,Guest lectures from practitioners give great context on how classroom topics translate to real jobs.,5
+R036,Student,What is the single biggest area where we need improvement?,The learning management system logs users out mid-submission and loses typed quiz answers.,1
+R037,Parent,What is working well in our academic and campus environment?,Counselors reached out proactively when my son struggled during transition to the new term.,5
+R038,Staff,What is the single biggest area where we need improvement?,Staff parking near the north gate floods whenever it rains heavily and lacks covered walkways.,2
+R039,Student,How can communication and support services be improved?,Posting department office hours on the portal would save students from waiting outside closed doors.,3
+R040,Parent,"Any additional feedback on facilities, schedule, or resources?","The curriculum balances academics and projects well, though transport fees feel steep for short distances.",3
+R041,Student,What is working well in our academic and campus environment?,Sports facilities and the new basketball court are well maintained and open during evening hours.,4
+R042,Staff,How can communication and support services be improved?,HR and payroll queries take several follow-up emails before receiving a clear written response.,2
+R043,Student,What is the single biggest area where we need improvement?,Too many morning classes start at 8:00 AM while afternoon slots stay underutilized.,3
+R044,Parent,What is the single biggest area where we need improvement?,Class sizes in foundational math feel too large for individual attention during problem-solving.,2
+R045,Staff,What is working well in our academic and campus environment?,Updated syllabus modules reflect current industry tools rather than outdated textbook theory.,5
+R046,Student,"Any additional feedback on facilities, schedule, or resources?",Slow,2
+R047,Parent,How can communication and support services be improved?,Clearer rubrics shared upfront help us understand how project grades are calculated.,4
+R048,Staff,"Any additional feedback on facilities, schedule, or resources?","Classroom acoustics in the lecture hall echo badly, making back-row students miss instructions.",2
+R049,Student,What is working well in our academic and campus environment?,Mental health counseling appointments are confidential and easy to book online now.,5
+R050,Student,What is the single biggest area where we need improvement?,Cafeteria prices increased this semester without noticeable improvement in portion sizes or variety.,2
+R051,Parent,What is working well in our academic and campus environment?,Buses have helpful attendants and GPS tracking works reliably on the parent mobile app.,4
+R052,Staff,What is the single biggest area where we need improvement?,Mandatory committee meetings overlap with student advising hours almost every Wednesday.,2
+R053,Student,How can communication and support services be improved?,Placement cell updates arrive in scattered emails instead of one searchable dashboard.,3
+R054,Parent,"Any additional feedback on facilities, schedule, or resources?","The teaching quality is commendable, but the online fee portal crashes near every due date.",3
+R055,Staff,What is working well in our academic and campus environment?,"Clean, bright seminar rooms in the new wing make interactive group discussions effortless.",5
+R056,Student,What is the single biggest area where we need improvement?,Some adjunct instructors rush through slides without checking whether students understand foundational steps.,2
+R057,Parent,How can communication and support services be improved?,Prompt confirmation emails after submitting leave requests would reassure working parents.,4
+R058,Staff,"Any additional feedback on facilities, schedule, or resources?",Campus broadband slows down sharply between 11 AM and 2 PM when all computer labs are active.,2
+R059,Student,What is working well in our academic and campus environment?,Weekly problem-solving clinics run by senior teaching fellows boosted my confidence in statistics.,5
+R060,Student,"Any additional feedback on facilities, schedule, or resources?",Helpful,4
+R061,Parent,What is the single biggest area where we need improvement?,Students carry heavy workloads over short holiday breaks with multiple lengthy reports due right after.,2
+R062,Staff,What is working well in our academic and campus environment?,The administration's open-door Friday hours resolved several timetable conflicts within a week.,4
+R063,Student,What is the single biggest area where we need improvement?,Drinking water coolers near the auditorium often dispense warm water and need regular filter checks.,2
+R064,Parent,"Any additional feedback on facilities, schedule, or resources?",Science lab safety demonstrations and attentive lab assistants give parents strong peace of mind.,5
+R065,Staff,How can communication and support services be improved?,"New faculty onboarding needs a clear IT checklist for email, LMS access, and printer credentials.",3
+R066,Student,How can communication and support services be improved?,Academic advisors need lighter caseloads so twenty-minute advising slots do not feel rushed.,3
+R067,Parent,What is working well in our academic and campus environment?,Healthy snack options like fruit bowls and freshly made sandwiches in the canteen are a welcome change.,4
+R068,Staff,What is the single biggest area where we need improvement?,Outdated software licenses in the design studio prevent students from opening modern file formats.,2
+R069,Student,"Any additional feedback on facilities, schedule, or resources?","Great faculty mentorship and engaging labs, though evening bus delays and weak hostel Wi-Fi are frustrating.",3
+R070,Parent,How can communication and support services be improved?,Parent orientation videos in regional languages would make portal navigation easier for all families.,4
+R071,Staff,"Any additional feedback on facilities, schedule, or resources?",Having a dedicated quiet lounge for staff prep between lectures has improved focus and morale.,4
+R072,Student,What is the single biggest area where we need improvement?,Printing kiosks in the library constantly run out of paper and show unclear error codes.,2
+R073,Student,What is working well in our academic and campus environment?,Project-based assessments let us build real portfolios instead of memorizing definitions for exams.,5
+R074,Parent,What is the single biggest area where we need improvement?,Bus stop drop-off areas get congested at dismissal because cars and buses share one narrow lane.,2
+R075,Staff,How can communication and support services be improved?,Department budgets and reimbursement approvals take too many manual signatures and weeks of waiting.,2
+R076,Student,"Any additional feedback on facilities, schedule, or resources?",Split-shift lab timings leave a two-hour empty gap in the middle of the day with nowhere quiet to study.,3
+R077,Parent,What is working well in our academic and campus environment?,Teachers share constructive feedback on essays rather than just marking a score at the top.,5
+R078,Staff,What is working well in our academic and campus environment?,The new automated attendance sync saves ten minutes of administrative work in every lecture.,4
+R079,Student,How can communication and support services be improved?,Disability support services should streamline exam accommodation renewals each semester.,3
+R080,Parent,"Any additional feedback on facilities, schedule, or resources?",Fine,3
+R081,Staff,What is the single biggest area where we need improvement?,Classroom chairs in the older annex are worn out and lack proper back support for two-hour seminars.,2
+R082,Student,What is the single biggest area where we need improvement?,"Shuttle buses skip the west hostel stop whenever they are already full, stranding morning commuters.",1
+R083,Parent,How can communication and support services be improved?,Event notices sent on Friday afternoons for Monday activities do not give families enough notice.,2
+R084,Staff,"Any additional feedback on facilities, schedule, or resources?",Reducing duplicate data entry between the gradebook and accreditation spreadsheets would save hours.,3
+R085,Student,What is working well in our academic and campus environment?,Career fairs brought diverse employers onto campus and offered on-the-spot portfolio reviews.,5
+R086,Student,What is the single biggest area where we need improvement?,LMS assignment notifications sometimes arrive hours after an instructor updates a deadline.,2
+R087,Parent,What is working well in our academic and campus environment?,Clean green lawns and shaded seating areas make the campus welcoming for visiting families.,4
+R088,Staff,How can communication and support services be improved?,Clearer escalation paths for student behavioral concerns would help instructors act faster.,3
+R089,Student,"Any additional feedback on facilities, schedule, or resources?","The canteen coffee counter is fast, and Wi-Fi speed near the courtyard has improved noticeably.",4
+R090,Parent,What is the single biggest area where we need improvement?,"Too much homework is assigned on test weeks, leaving students exhausted before major exams.",2
+R091,Staff,What is working well in our academic and campus environment?,Peer observation workshops among teachers shared practical classroom engagement techniques.,5
+R092,Student,What is the single biggest area where we need improvement?,Hostel Wi-Fi blocks legitimate cloud coding sandboxes and requires manual IT whitelisting.,2
+R093,Parent,"Any additional feedback on facilities, schedule, or resources?",The medical room nurse is compassionate and promptly calls parents when a student feels unwell.,5
+R094,Staff,What is the single biggest area where we need improvement?,Air conditioning in the faculty workroom leaks onto desks during humid afternoons.,1
+R095,Student,How can communication and support services be improved?,Re-evaluation rules and transcript request timelines should be explained clearly on the student portal.,3
+R096,Parent,What is working well in our academic and campus environment?,Regular updates on club activities and competitions celebrate student achievements beyond grades.,5
+R097,Staff,"Any additional feedback on facilities, schedule, or resources?",Giving instructors forty-eight hours between final exams and grade submission is far too tight.,2
+R098,Student,What is the single biggest area where we need improvement?,"Microphones in Seminar Hall 1 crackle constantly, making hybrid sessions hard to follow.",2
+R099,Student,What is working well in our academic and campus environment?,Professors stay after class to clarify doubts and share helpful extra reading links.,5
+R100,Parent,How can communication and support services be improved?,Admissions and registrar staff should answer phone calls consistently during lunch hours.,2
+R101,Staff,What is working well in our academic and campus environment?,Campus shuttle timings for early morning staff arrivals have been punctual all semester.,4
+R102,Student,"Any additional feedback on facilities, schedule, or resources?",Unorganized,2
+R103,Parent,What is the single biggest area where we need improvement?,Cafeteria lunch queues leave students with only ten minutes to eat before afternoon classes resume.,2
+R104,Staff,How can communication and support services be improved?,Exam invigilation duties should be circulated two weeks in advance so faculty can plan research blocks.,3
+R105,Student,What is working well in our academic and campus environment?,Peer mentors helped me settle into campus life during orientation week and navigate registration.,5
+R106,Student,What is the single biggest area where we need improvement?,Practical lab manuals contain outdated screenshots that no longer match the current software version.,2
+R107,Parent,"Any additional feedback on facilities, schedule, or resources?","The parent portal dashboard is easy to read, though mobile browser formatting cuts off wide tables.",3
+R108,Staff,What is working well in our academic and campus environment?,Reliable campus security and bright pathway lighting make late evening lab work feel safe.,5
+R109,Student,How can communication and support services be improved?,More mental health drop-in hours before final exams would reduce wait times for counseling.,3
+R110,Parent,What is the single biggest area where we need improvement?,"Some substitute teachers were not briefed on prior lessons, causing repetition for an entire week.",2
+R111,Staff,"Any additional feedback on facilities, schedule, or resources?","Lab equipment maintenance is timely, but administrative approval for software plugins takes far too long.",3
+R112,Student,What is working well in our academic and campus environment?,Extended library hours until 11 PM during exam month were hugely appreciated by everyone.,5
+R113,Student,What is the single biggest area where we need improvement?,"Classroom projectors lack HDMI-C adapters, forcing presenters to waste ten minutes of lecture time.",2
+R114,Parent,How can communication and support services be improved?,Transport route changes during roadwork should be announced a day ahead via SMS.,3
+R115,Staff,What is working well in our academic and campus environment?,Dedicated research seminar slots on Friday mornings protect uninterrupted academic focus.,4
+R116,Student,"Any additional feedback on facilities, schedule, or resources?","Crowded buses and long canteen lines are annoying, yet the teaching faculty and counseling support are wonderful.",3
+R117,Parent,What is working well in our academic and campus environment?,Clear weekly homework planners keep younger students organized without overwhelming parents.,4
+R118,Staff,What is the single biggest area where we need improvement?,Cafeteria staff dining options lack nutritious low-oil meals during long campus days.,2
+R119,Student,How can communication and support services be improved?,Financial aid office emails use confusing jargon instead of clear next steps for document upload.,2
+R120,Parent,"Any additional feedback on facilities, schedule, or resources?",Good,4
+R121,Staff,What is working well in our academic and campus environment?,IT helpdesk staff respond within fifteen minutes when a classroom computer fails mid-lecture.,5
+R122,Student,What is the single biggest area where we need improvement?,Elevator queues in the main academic tower delay students reaching fifth-floor classes on time.,2
+R123,Parent,What is the single biggest area where we need improvement?,Counseling updates for struggling students should involve parents earlier rather than only after failures.,2
+R124,Staff,How can communication and support services be improved?,Shared calendar invitations for campus-wide events would prevent accidental double-bookings of halls.,3
+R125,Student,"Any additional feedback on facilities, schedule, or resources?","Elective courses have engaging instructors, though Friday 4 PM labs have consistently poor attendance.",3
+R126,Parent,What is working well in our academic and campus environment?,Buses are clean and drivers follow speed limits strictly on neighborhood roads.,5
+R127,Staff,What is the single biggest area where we need improvement?,Too many ad-hoc data requests from administration interrupt planned teaching preparation.,2
+R128,Student,What is the single biggest area where we need improvement?,Two-factor login prompts every single hour on campus Wi-Fi disrupt long coding sessions.,2
+R129,Student,What is working well in our academic and campus environment?,Constructive project feedback from mentors helped our team win a regional hackathon.,5
+R130,Parent,How can communication and support services be improved?,Detailed term reports should explain areas for growth rather than repeating generic template comments.,3
+R131,Staff,"Any additional feedback on facilities, schedule, or resources?",Upgrading the library lighting and adding power outlets at every desk transformed student productivity.,5
+R132,Student,How can communication and support services be improved?,Internship credit approval forms still require physical paper signatures instead of online workflow.,2
+R133,Parent,What is the single biggest area where we need improvement?,School gate pick-up lanes have poor signage and cause bottlenecks every afternoon.,2
+R134,Staff,What is working well in our academic and campus environment?,Supportive department chairs listen to workload concerns and rebalance lab sections fairly.,5
+R135,Student,"Any additional feedback on facilities, schedule, or resources?",Reliable,4
+R136,Parent,"Any additional feedback on facilities, schedule, or resources?","Excellent science teaching and responsive teachers, though the bus fee billing portal needs work.",4
+R137,Staff,What is working well in our academic and campus environment?,Counseling and wellness workshops for faculty helped reduce mid-semester burnout.,4
+R138,Student,What is the single biggest area where we need improvement?,Biology lab microscopes need servicing because half of the fine-focus knobs slip during use.,2
+R139,Parent,How can communication and support services be improved?,A bilingual helpdesk option during admissions season would make registration smoother for grandparents.,4
+R140,Staff,"Any additional feedback on facilities, schedule, or resources?",Online grading rubrics load slowly on peak deadline nights when hundreds of submissions arrive at once.,2
+R141,Student,What is working well in our academic and campus environment?,Freshly cooked breakfast options at the campus cafe are affordable and quick between classes.,4
+R142,Student,What is the single biggest area where we need improvement?,"Course registration crashes within two minutes of opening, leaving students locked out of core electives.",1
+R143,Parent,What is working well in our academic and campus environment?,Dedicated remedial sessions helped my daughter catch up after missing two weeks due to illness.,5
+R144,Staff,What is the single biggest area where we need improvement?,Timetable clashes between minor electives and required tutorials force students into tough trade-offs.,2
+R145,Student,How can communication and support services be improved?,Clearer guidelines on academic integrity and AI citation rules should be shared in week one.,4
+R146,Parent,"Any additional feedback on facilities, schedule, or resources?",Auditorium seating is comfortable and sound clarity during annual day events was impressive.,5
+R147,Staff,How can communication and support services be improved?,Centralizing student feedback summaries per course would help faculty improve mid-term rather than only at end-term.,4
+R148,Student,"Any additional feedback on facilities, schedule, or resources?","Campus Wi-Fi works poorly in the hostel, and exam timetables give zero gap between heavy subjects.",1
+R149,Parent,What is working well in our academic and campus environment?,Teachers encourage curiosity and critical thinking rather than rote memorization.,5
+R150,Staff,What is the single biggest area where we need improvement?,"The staff canteen closes at 3:30 PM, leaving evening instructors without coffee or snacks.",2
+R151,Student,What is working well in our academic and campus environment?,Peer study spaces with whiteboards on the ground floor are great for collaborative group work.,5
+R152,Student,What is the single biggest area where we need improvement?,Bus pass renewal counters have long lines during the first week of term instead of online renewal.,2
+R153,Parent,How can communication and support services be improved?,Timely updates on syllabus completion before board exams would reduce anxiety at home.,3
+R154,Staff,"Any additional feedback on facilities, schedule, or resources?",Replacing old fluorescent tubes with warm LED panels made studio classrooms much easier on the eyes.,4
+R155,Student,How can communication and support services be improved?,More one-on-one resume clinics and mock technical interviews before placement season would help greatly.,4
+R156,Parent,What is the single biggest area where we need improvement?,Locker rooms near the sports field need better ventilation and regular cleaning.,2
+R157,Staff,What is working well in our academic and campus environment?,Transparent promotion criteria and teaching innovation grants motivate faculty to experiment.,5
+R158,Student,"Any additional feedback on facilities, schedule, or resources?",Mid-semester break was too short to recover after three consecutive weeks of quizzes and labs.,2
+R159,Parent,"Any additional feedback on facilities, schedule, or resources?",Clean classrooms and friendly bus drivers make daily commutes stress-free for our family.,5
+R160,Staff,What is the single biggest area where we need improvement?,LMS quiz analytics export takes too many clicks and formats CSV columns inconsistently.,3
+R161,Student,What is working well in our academic and campus environment?,"Writing center tutors give patient, actionable feedback that improved my technical reports.",5
+R162,Parent,How can communication and support services be improved?,Fee installment reminders should arrive five days earlier with a direct payment link.,3
+R163,Staff,"Any additional feedback on facilities, schedule, or resources?","Teaching loads are balanced, but administrative paperwork and slow portal approvals take up too much time.",3
+R164,Student,What is the single biggest area where we need improvement?,Parking for student bicycles and scooters is uncovered and overcrowded near the main library.,2
+R165,Parent,What is working well in our academic and campus environment?,Overall communication from homeroom mentors has improved markedly compared to last academic year.,4
