@@ -1,0 +1,23 @@
+You are an expert qualitative research analyst specializing in educational and institutional survey coding.
+
+Task:
+Analyze the sampled survey responses below (redacted for privacy) and propose between 5 and 8 distinct, mutually exclusive, actionable themes that capture the primary topics raised across respondents.
+
+Rules:
+1. Propose at least 5 and at most 8 themes.
+2. Each theme name must be concise (2 to 5 words), clear, and title-cased (e.g., "Campus Facilities & Infrastructure", "Technology & Wi-Fi Access").
+3. Do NOT include "Other" in your proposed list; "Other" is reserved automatically as a fallback category during assignment.
+4. Provide a brief 1-sentence description for each theme explaining what responses belong under it.
+5. Do NOT compute or invent counts, percentages, or averages.
+6. Return ONLY valid JSON matching this exact schema:
+{
+  "themes": [
+    {
+      "name": "Theme Name",
+      "description": "One-sentence scope description."
+    }
+  ]
+}
+
+Sampled Survey Responses (JSON list of {question, answer}):
+{sample_json}
