@@ -2,12 +2,15 @@
 
 from __future__ import annotations
 
+import json
 from io import BytesIO
 from pathlib import Path
 from types import SimpleNamespace
 
+import httpx
 import pytest
 from groq import APIConnectionError, AuthenticationError, RateLimitError
+from streamlit.testing.v1 import AppTest
 
 from src.data_utils import (
     DataValidationError,
@@ -250,17 +253,26 @@ def test_12_api_error_handling_and_prompt_v2_improvement():
     with pytest.raises(AIServiceError, match="GROQ_API_KEY"):
         create_groq_client("your_groq_api_key_here")
 
-    auth_err = AuthenticationError("bad key", response=SimpleNamespace(status_code=401, headers={}), body=None)
+    dummy_req = httpx.Request("POST", "https://api.groq.com/openai/v1/chat/completions")
+    auth_err = AuthenticationError(
+        "bad key",
+        response=httpx.Response(status_code=401, request=dummy_req),
+        body=None,
+    )
     client_auth = _make_fake_client([auth_err])
     with pytest.raises(AIServiceError, match="Authentication failed"):
         propose_themes(client_auth, "llama-3.3-70b-versatile", [{"question": "Q", "answer": "A"}])
 
-    rate_err = RateLimitError("slow down", response=SimpleNamespace(status_code=429, headers={}), body=None)
+    rate_err = RateLimitError(
+        "slow down",
+        response=httpx.Response(status_code=429, request=dummy_req),
+        body=None,
+    )
     client_rate = _make_fake_client([rate_err])
     with pytest.raises(AIServiceError, match="rate limit"):
         write_theme_report(client_rate, "llama-3.3-70b-versatile", {"themes": [{"theme": "T"}]}, {"T": ["Q"]})
 
-    conn_err = APIConnectionError(request=SimpleNamespace())
+    conn_err = APIConnectionError(request=dummy_req)
     client_conn = _make_fake_client([conn_err])
     with pytest.raises(AIServiceError, match="Unable to reach Groq"):
         propose_themes(client_conn, "llama-3.3-70b-versatile", [{"question": "Q", "answer": "A"}])
@@ -269,3 +281,73 @@ def test_12_api_error_handling_and_prompt_v2_improvement():
     v2 = load_prompt("assign_themes.txt")
     assert "One-Word" in v2 and "Multi-Theme" in v2
     assert "One-Word" not in v1
+
+
+def test_13_streamlit_ui_initial_render():
+    at = AppTest.from_file(str(PROJECT_ROOT / "app.py")).run(timeout=15)
+    assert not at.exception
+    assert not at.error
+    metrics = {m.label: m.value for m in at.metric}
+    assert metrics["Total Responses"] == "165"
+    assert metrics["Avg Satisfaction"] == "3.18 / 5.0"
+    assert metrics["Positive Share (4–5★)"] == "40.6%"
+
+
+def test_14_streamlit_end_to_end_pipeline_with_mocked_groq(monkeypatch):
+    sample_df = load_and_validate_csv(SAMPLE_CSV)
+    proposed_payload = json.dumps(
+        {
+            "themes": [
+                {"name": theme, "description": f"Feedback about {theme}"}
+                for theme in APPROVED_THEMES[:6]
+            ]
+        }
+    )
+
+    def _build_batch_payload(batch_ids: list[str]) -> str:
+        return json.dumps(
+            {
+                "assignments": [
+                    {
+                        "response_id": rid,
+                        "theme": APPROVED_THEMES[idx % 6] if idx % 7 != 0 else "Other",
+                    }
+                    for idx, rid in enumerate(batch_ids)
+                ]
+            }
+        )
+
+    batch_size = 20
+    all_ids = sample_df["response_id"].tolist()
+    batch_responses = [
+        _build_batch_payload(all_ids[i : i + batch_size])
+        for i in range(0, len(all_ids), batch_size)
+    ]
+    report_md = "## Executive Summary\nMocked theme report with verbatim quote."
+    fake_client = _make_fake_client([proposed_payload, *batch_responses, report_md])
+
+    monkeypatch.setenv("GROQ_API_KEY", "gsk_test_mock_key_123456")
+    monkeypatch.setattr("src.groq_client.Groq", lambda api_key: fake_client)
+
+    at = AppTest.from_file(str(PROJECT_ROOT / "app.py")).run(timeout=15)
+    assert not at.exception
+
+    propose_btn = next(b for b in at.button if "Propose 5–8 Themes" in b.label)
+    propose_btn.click().run(timeout=15)
+    assert not at.exception
+    assert not at.error
+    assert len(at.session_state["proposed_themes"]) == 6
+
+    assign_btn = next(b for b in at.button if "Assign All 165 Responses" in b.label)
+    assign_btn.click().run(timeout=15)
+    assert not at.exception
+
+    metrics = {m.label: m.value for m in at.metric}
+    assert metrics["Assigned Rows"] == "165 / 165"
+    assert metrics["Assignment Coverage"] == "100.0%"
+    assert metrics["Measured Agreement Rate (Spot Check)"] == "100.0% (20/20)"
+
+    report_btn = next(b for b in at.button if "Generate Theme Report" in b.label)
+    report_btn.click().run(timeout=15)
+    assert not at.exception
+    assert "Executive Summary" in at.session_state["theme_report_md"]
