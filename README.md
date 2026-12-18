@@ -56,12 +56,12 @@ All prompts live under `prompts/` and are loaded directly by `src/groq_client.py
 
 Detailed test records are maintained in [`test-log.md`](test-log.md).
 
-- **Verified Locally (Python 3.13.7)**:
-  - Syntax compilation (`py_compile`) across all 6 Python modules: **PASS**
-  - Dataset schema, 165-row count, 1–5 score range, and pandas group means: **PASS**
-  - PII scrubber detection (`4/4` synthetic PII patterns) and zero false positives across all 165 rows: **PASS**
-  - Prompt template & v1→v2 edge-case rule checks: **PASS**
-- **Automated `pytest` Suite (`tests/test_analyzer.py`)**: 12 unit/integration tests covering empty/malformed CSVs, pandas math, PII redaction, JSON fence parsing, edge cases (one-word & multi-theme), completeness checks, and Groq error handling (run `pytest -v` after installing `requirements.txt`).
+- **Automated `pytest -v` Suite (`tests/test_analyzer.py`)**: **14 / 14 PASSED** (`3.44s` on Python 3.13.7):
+  - CSV schema & empty/malformed/out-of-range error handling (`test_01`–`test_04`): **PASS**
+  - Pandas group satisfaction & overall KPI math (`test_05`): **PASS**
+  - Prompt privacy (stratified sampling columns) & PII scrubbing with `0` false positives on 165 rows (`test_06`–`test_07`): **PASS**
+  - JSON fence parsing, 5–8 theme validation, one-word & multi-theme edge cases, missing-ID retry, `100%` completeness, and Groq SDK error mapping (`test_08`–`test_12`): **PASS**
+  - Streamlit `AppTest` UI initial render & full end-to-end mocked pipeline (`test_13`–`test_14`): **PASS**
 
 ---
 
@@ -80,11 +80,11 @@ Detailed test records are maintained in [`test-log.md`](test-log.md).
 - **Automated PII Redaction**: `src/pii.py` masks emails, phone numbers, URLs, and ID numbers prior to Groq API calls and displays the redaction count in the UI.
 - **Zero Real Personal Data**: `data/survey_responses.csv` is 100% synthetic with no names, emails, or confidential information.
 - **Deterministic Math**: All totals, group averages, percentages, and filters run exclusively in `pandas`, never via LLM arithmetic.
-- **20-Row Human-AI Agreement Audit**: Included directly in Tab 4 (`✅ 20-Row QA Audit`) of `app.py` to spot-check 20 coded assignments and measure human agreement rate.
+- **20-Row Human-AI Agreement Audit**: Included directly in Tab 4 (`✅ 20-Row QA Audit`) of `app.py` to spot-check 20 coded assignments, compute the agreement rate, and download `qa_audit_20_rows.csv`.
 
 ---
 
-## 7. Running Locally & Deployment
+## 7. Running Locally, Deployment & Submission Checklist
 
 ### Local Setup
 ```bash
@@ -94,7 +94,7 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate  |  macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env
-# Add your GROQ_API_KEY inside .env
+# Add your GROQ_API_KEY inside .env (or paste it in the Settings panel at runtime)
 streamlit run app.py
 ```
 
@@ -106,10 +106,18 @@ pytest -v
 ### Live App Link (Streamlit Community Cloud)
 - **Live URL**: `[Add your Streamlit Community Cloud URL after deployment]`
 - **Deployment Steps**:
-  1. Push this repository to GitHub (verify `.env` is NOT committed).
+  1. Create a GitHub repository and push this repo (`git remote add origin <your-repo-url> && git push -u origin main`). Verify `.env` and `.venv/` are NOT committed.
   2. In [Streamlit Community Cloud](https://share.streamlit.io/), create a new app pointing to `app.py`.
   3. Under **App Settings → Secrets**, add:
      ```toml
      GROQ_API_KEY = "gsk_your_actual_key_here"
      ```
-  4. Deploy and click **Load Sample Dataset** to run end-to-end on `data/survey_responses.csv`.
+  4. Deploy — the app auto-loads `data/survey_responses.csv` (165 rows); click **Propose 5–8 Themes from Sample** → **Approve & Assign All 165 Responses** → **Generate Theme Report with Quotes**, then record your live **20-Row QA Audit** agreement rate in `test-log.md`.
+
+### AI-37 Submission Checklist
+- [x] `app.py` & `requirements.txt` present and verified (`14/14` `pytest -v` tests passing)
+- [x] Synthetic 165-row dataset in `data/survey_responses.csv` (`>= 150` rows)
+- [x] All prompt files in `prompts/` (`propose_themes.txt`, `assign_themes.txt`, `assign_themes_v1_baseline.txt`, `write_report.txt`)
+- [x] `.env.example` included with zero committed secrets
+- [x] `test-log.md` populated with 14 test cases & v1→v2 prompt evaluation
+- [ ] Push to GitHub, deploy on Streamlit Community Cloud with `GROQ_API_KEY` in App Secrets, record live 20-row agreement %, and paste Live URL above
